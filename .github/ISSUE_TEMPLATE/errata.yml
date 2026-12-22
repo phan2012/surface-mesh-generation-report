@@ -1,0 +1,79 @@
+name: 报告勘误
+description: 报告正文、公式、图号、表号、引用或表述有误
+title: "[Errata] "
+labels: ["errata"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮助改进报告！请尽量精确地指出问题，方便维护者定位与核实。
+
+        **提示**：如果问题涉及未公开材料、个人隐私或第三方授权，请不要在公开 Issue 中粘贴敏感内容；请按 [NOTICE.md](https://github.com/phan2012/surface-mesh-generation-report/blob/main/NOTICE.md) 第 5 节联系维护者。
+
+  - type: input
+    id: version
+    attributes:
+      label: 报告版本
+      description: 你查看的是哪个版本？
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 位置
+      description: 页码、章节号、图号、表号或公式编号，越多越好。
+      placeholder: "例如：第 12 页，2.3.2 节；或 图 3.5 / 表 2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: quote
+    attributes:
+      label: 原文
+      description: 贴出有问题的原文或公式（可复制）。
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: 建议修正
+      description: 你认为正确的写法是什么？如果不确定，可以说明你的疑问。
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 依据 / 来源
+      description: 论文、教材、标准、官方文档或可核验链接；如果只是阅读疑问，也可以说明理由。
+      render: markdown
+    validations:
+      required: false
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 影响范围
+      description: 这个问题影响什么？
+      options:
+        - 仅排版/文字，不影响理解
+        - 影响一个局部表述或公式
+        - 影响多个章节/图表/引用
+        - 不确定
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已确认使用的是当前最新版本，并搜索过已有 Issue。
+          required: true
+        - label: 我没有在公开 Issue 中粘贴未公开材料、个人隐私或未经授权的第三方内容。
+          required: true

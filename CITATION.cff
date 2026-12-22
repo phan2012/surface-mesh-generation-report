@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this report, please cite it using the metadata below."
+title: "曲面网格生成技术报告"
+type: report
+authors:
+  - name: "Wenshan"
+    alias: "phan2012"
+    website: "https://github.com/phan2012"
+date-released: 2026-12-22
+version: "1.0.0"
+license: "CC-BY-NC-SA-4.0"
+license-url: "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+repository-code: "https://github.com/phan2012/surface-mesh-generation-report"
+url: "https://github.com/phan2012/surface-mesh-generation-report"
+keywords:
+  - surface mesh generation
+  - anisotropic mesh adaptation
+  - metric-driven meshing
+  - continuous mesh framework
+  - Delaunay triangulation
+  - constrained Delaunay triangulation
+  - mesh data structures
+  - geometric predicates
+  - spatial indexing
+  - Gmsh
+  - TetGen
+  - AI for mesh generation
+  - 曲面网格生成
+  - 各向异性网格
+abstract: >-
+  本报告围绕曲面网格生成，系统梳理度量驱动的各向异性自适应网格生成框架、
+  Delaunay 与约束 Delaunay 剖分、网格数据结构、几何谓词与空间索引等基础构件，
+  并以生成式、判别式和编排式三类范式归纳 AI 时代的网格生成工作与开放问题。
+  报告共 106 页，含 5 章与 13 张表。

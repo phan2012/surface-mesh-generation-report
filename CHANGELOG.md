@@ -1,0 +1,40 @@
+# 更新日志
+
+本文件记录《曲面网格生成技术报告》仓库的版本变更。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号遵循 [语义化版本](https://semver.org/lang/zh-CN/) 的文档化用法：
+
+- **MAJOR**：报告主题、章节结构或核心结论发生重大变化；
+- **MINOR**：新增章节、图表、附录或重要内容；
+- **PATCH**：勘误、排版、链接与表述修正。
+
+## [Unreleased]
+
+### 计划中
+
+- 持续收集并核实读者勘误（见 [docs/errata.md](docs/errata.md)）；
+- 根据反馈补充阅读指南、术语表与常见问题；
+- 评估是否增加图索引、术语索引与英文导读扩展。
+
+## [1.0.0] - 2026-12-22
+
+### Added
+
+- 首次公开发布《曲面网格生成技术报告》（106 页，5 章，13 张表）。
+- 发布完整 PDF：`report/曲面网格生成技术报告.pdf`。
+- 发布可编辑 DOCX 源文件：`report/source/曲面网格生成技术报告.docx`。
+- 提供项目主页与英文概览：`README.md`、`README.en.md`。
+- 提供阅读指南、详细目录、报告元数据、FAQ、勘误页与 v1.0.0 发布说明。
+- 添加 `LICENSE`（CC BY-NC-SA 4.0，原创内容）与 `NOTICE.md`（第三方内容、商标与免责声明）。
+- 添加 `CITATION.cff`、`CHANGELOG.md`、`CONTRIBUTING.md`、`CODE_OF_CONDUCT.md`、`SECURITY.md`。
+- 添加 GitHub Issue 模板（报告勘误、内容建议、问题）、PR 模板与 CI 校验工作流。
+- 添加文件完整性、校验和、PDF 页数与 Markdown 相对链接检查脚本。
+- 添加原创项目封面 `docs/assets/cover.png`。
+
+### Known limitations
+
+- 报告是技术调研工作记录，不是同行评审论文，也不附带可执行的网格生成实现。
+- 报告中包含第三方文献、图表与项目资料；这些内容不在本仓库许可范围内，详见 `NOTICE.md`。
+- 暂未申请 DOI；引用时请使用 GitHub 仓库 URL 与版本号。
+- AI 范式章节时效性较强，后续将根据领域进展与读者反馈持续补充。
+
+[Unreleased]: https://github.com/phan2012/surface-mesh-generation-report/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.0

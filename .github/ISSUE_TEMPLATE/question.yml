@@ -1,0 +1,60 @@
+name: 阅读问题 / 使用问题
+description: 对某节内容不理解，或对文件、引用、许可、贡献方式有疑问
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提问！请先查看 [阅读指南](https://github.com/phan2012/surface-mesh-generation-report/blob/main/docs/reading-guide.md) 与 [FAQ](https://github.com/phan2012/surface-mesh-generation-report/blob/main/docs/faq.md)，避免重复问题。
+
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 问题类型
+      options:
+        - 报告内容理解（某章/某节/公式）
+        - 文件与版本（PDF/DOCX/校验）
+        - 引用与许可
+        - 贡献流程
+        - 仓库/链接/CI 问题
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 相关位置（可选）
+      description: 页码、章节、图号、表号或链接。
+      placeholder: "例如：第 2.2 节；或 README 的“仓库结构”"
+    validations:
+      required: false
+
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题
+      description: 请尽量具体，说明你已读到什么、卡在哪里。
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充背景（可选）
+      description: 你的目标、已尝试的做法、相关文献或环境信息。
+      render: markdown
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索过已有 Issue，并阅读了 FAQ / 阅读指南。
+          required: true
+        - label: 我没有在公开 Issue 中粘贴未公开材料、个人隐私或敏感信息。
+          required: true

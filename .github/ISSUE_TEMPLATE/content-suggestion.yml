@@ -1,0 +1,65 @@
+name: 内容建议 / 文献补充
+description: 建议补充论文、案例、算法对比、AI4Mesh 进展或新的章节
+title: "[Suggestion] "
+labels: ["content"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        欢迎提出内容建议！请尽量说明“补什么、为什么、放在哪里”，以及可核验的来源。
+
+        **提示**：请勿提交未经授权的第三方素材；如涉及版权内容，请先阅读 [NOTICE.md](https://github.com/phan2012/surface-mesh-generation-report/blob/main/NOTICE.md)。
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 建议所属方向
+      options:
+        - 第 1 章 引言 / 研究背景
+        - 第 2 章 度量驱动框架
+        - 第 3 章 Delaunay / 约束 Delaunay
+        - 第 4 章 数据结构 / 几何谓词 / 空间索引
+        - 第 5 章 AI 范式下的网格生成
+        - 参考文献 / 术语 / 图表
+        - 仓库文档 / 阅读指南 / 其他
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议内容
+      description: 希望补充或调整什么？
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: 为什么值得加入
+      description: 解决了什么缺口？对哪类读者有帮助？与现有内容如何衔接？
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: 参考文献 / 链接
+      description: 请提供可核验的论文、DOI、arXiv、官方文档或项目链接。
+      render: markdown
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我搜索过已有 Issue，确认这不是重复建议。
+          required: true
+        - label: 我提供的来源可公开访问，且没有粘贴未公开或受限材料。
+          required: true
+        - label: 我理解是否采纳由维护者根据内容范围、准确性与许可情况决定。
+          required: true

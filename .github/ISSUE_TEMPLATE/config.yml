@@ -1,0 +1,15 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: 阅读指南与章节导读
+    url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/docs/reading-guide.md
+    about: 先看这里，了解报告结构、前置知识与推荐阅读路径。
+  - name: 报告 PDF（106 页）
+    url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/report/曲面网格生成技术报告.pdf
+    about: 下载或在线阅读完整报告。
+  - name: 贡献指南
+    url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/CONTRIBUTING.md
+    about: 提交 Issue/PR 之前，请先了解贡献流程与许可要求。
+  - name: 第三方内容与权利说明
+    url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/NOTICE.md
+    about: 涉及第三方素材、商标或权利问题时，请先阅读此说明。

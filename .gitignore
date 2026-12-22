@@ -1,0 +1,29 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling and caches
+.tools/
+.cache/
+_site/
+
+# Microsoft Word temporary files
+~$*
+
+# Scratch files
+*.tmp
+*.bak
