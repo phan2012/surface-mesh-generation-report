@@ -43,6 +43,7 @@ REQUIRED_PATHS = [
     "docs/errata.md",
     "docs/faq.md",
     "docs/releases/v1.0.0.md",
+    "docs/releases/v1.0.1.md",
     "docs/assets/cover.png",
     "scripts/verify_repo.py",
     "scripts/check_links.py",
@@ -166,13 +167,13 @@ def main() -> int:
 
     # --- key metadata sanity checks -------------------------------------
     checks = [
-        ("CITATION.cff", ["version:", "1.0.0", "CC-BY-NC-SA-4.0", "曲面网格生成技术报告"]),
-        ("README.md", ["曲面网格生成技术报告", "CITATION.cff", "report/曲面网格生成技术报告.pdf"]),
-        ("README.en.md", ["Surface Mesh Generation", "CITATION.cff", "README.md"]),
+        ("CITATION.cff", ["version:", "1.0.1", "CC-BY-NC-SA-4.0", "曲面网格生成技术报告"]),
+        ("README.md", ["曲面网格生成技术报告", "CITATION.cff", "report/曲面网格生成技术报告.pdf", "AI 参与声明", "v1.0.1"]),
+        ("README.en.md", ["Surface Mesh Generation", "CITATION.cff", "README.md", "AI involvement disclosure", "v1.0.1"]),
         ("LICENSE", ["Attribution-NonCommercial-ShareAlike 4.0 International", "NonCommercial", "ShareAlike"]),
-        ("CHANGELOG.md", ["[1.0.0]", "2026-12-22"]),
-        ("docs/report-metadata.md", ["65a52d55414fa9f9abe62609f4a91f7e1af5260abba94cbd081417c316a8bd6c", "106"]),
-        ("docs/errata.md", ["已确认勘误", "ERR-YYYY-NNN"]),
+        ("CHANGELOG.md", ["[1.0.1]", "[1.0.0]", "2026-12-22"]),
+        ("docs/report-metadata.md", ["bb81d9109cb5481372fa800f83656a37c9153a68219090d3cf2843f69f784fbc", "106", "AI 参与声明"]),
+        ("docs/errata.md", ["已确认勘误", "ERR-YYYY-NNN", "v1.0.1"]),
     ]
     for rel, needles in checks:
         path = ROOT / rel

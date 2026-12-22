@@ -8,18 +8,26 @@
 
 ## [Unreleased]
 
-### Changed
-
-- 修正 Issue 模板配置中的 PDF 链接编码，确保联系链接可用。
-- 明确 Release 附件的 ASCII 文件名与校验和适用范围。
-- 将发布说明中的仓库链接改为绝对 URL，确保在 GitHub Releases 页面中可访问。
-- 澄清许可范围：原创文档、封面与维护脚本适用 CC BY-NC-SA 4.0，第三方内容除外。
-
 ### 计划中
 
 - 持续收集并核实读者勘误（见 [docs/errata.md](docs/errata.md)）；
 - 根据反馈补充阅读指南、术语表与常见问题；
 - 评估是否增加图索引、术语索引与英文导读扩展。
+
+## [1.0.1] - 2026-12-22
+
+### Added
+
+- 报告封面新增中英文 AI 参与声明：AI 参与了资料检索、问题讨论以及文字勘误工作。
+- 新增 v1.0.1 发布说明与更新后的 Release 附件。
+
+### Changed
+
+- 更新报告 PDF 与 DOCX，并同步 `report/SHA256SUMS`、报告元数据与引用版本至 v1.0.1。
+- 修正 Issue 模板配置中的 PDF 链接编码，确保联系链接可用。
+- 明确 Release 附件的 ASCII 文件名与校验和适用范围。
+- 将发布说明中的仓库链接改为绝对 URL，确保在 GitHub Releases 页面中可访问。
+- 澄清许可范围：原创文档、封面与维护脚本适用 CC BY-NC-SA 4.0，第三方内容除外。
 
 ## [1.0.0] - 2026-12-22
 
@@ -43,5 +51,6 @@
 - 暂未申请 DOI；引用时请使用 GitHub 仓库 URL 与版本号。
 - AI 范式章节时效性较强，后续将根据领域进展与读者反馈持续补充。
 
-[Unreleased]: https://github.com/phan2012/surface-mesh-generation-report/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/phan2012/surface-mesh-generation-report/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.1
 [1.0.0]: https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.0

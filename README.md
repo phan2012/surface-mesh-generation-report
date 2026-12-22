@@ -26,6 +26,8 @@
 
 报告基于公开文献、技术资料与项目源码整理，属于**技术调研工作记录**，不是经过同行评审的期刊论文，也不附带可执行的网格生成器实现。
 
+> **AI 参与声明**：报告封面注明，AI 参与了资料检索、问题讨论以及文字勘误工作；报告的分析、结论与文责由作者承担。
+
 ## 报告速览
 
 | 项目 | 内容 |
@@ -33,9 +35,10 @@
 | 标题 | 曲面网格生成技术报告 |
 | 英文标题 | Surface Mesh Generation — Technical Report |
 | 作者 | Wenshan（GitHub: [@phan2012](https://github.com/phan2012)） |
-| 版本 | v1.0.0 |
+| 版本 | v1.0.1 |
 | 发布日期 | 2026-12-22（报告封面日期 2026-12-20） |
 | 语言 | 中文（含英文摘要） |
+| AI 参与 | 资料检索、问题讨论、文字勘误（见报告封面声明） |
 | 篇幅 | 106 页 · 5 章 · 13 张表 |
 | 主文件 | [PDF](report/曲面网格生成技术报告.pdf) · [DOCX](report/source/曲面网格生成技术报告.docx) |
 | 许可 | [CC BY-NC-SA 4.0](LICENSE)（仅限原创内容；第三方素材除外，见 [NOTICE](NOTICE.md)） |
@@ -80,7 +83,7 @@ flowchart LR
 
 - **正式阅读版**：[曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf)（106 页，约 4 MB）
 - **编辑源文件**：[曲面网格生成技术报告.docx](report/source/曲面网格生成技术报告.docx)（约 18 MB）
-- **推荐引用版本**：[GitHub Releases v1.0.0](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.0)
+- **推荐引用版本**：[GitHub Releases v1.0.1](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.1)
 - **报告目录与章节导读**：[详细目录](docs/outline.md) · [阅读指南](docs/reading-guide.md)
 - **文件校验与版本策略**：[报告元数据](docs/report-metadata.md)
 - **常见问题**：[FAQ](docs/faq.md)
@@ -114,6 +117,7 @@ flowchart LR
 │   ├── errata.md                 # 已确认勘误
 │   ├── faq.md                    # 常见问题
 │   ├── releases/v1.0.0.md        # v1.0.0 发布说明
+│   ├── releases/v1.0.1.md        # v1.0.1 发布说明（AI 参与声明）
 │   └── assets/cover.png          # 项目封面（原创）
 ├── scripts/
 │   ├── verify_repo.py            # 文件完整性、校验和、页数检查
@@ -145,7 +149,7 @@ flowchart LR
   title        = {曲面网格生成技术报告},
   year         = {2026},
   month        = {12},
-  version      = {1.0.0},
+  version      = {1.0.1},
   howpublished = {GitHub},
   url          = {https://github.com/phan2012/surface-mesh-generation-report},
   note         = {106 pages, in Chinese}

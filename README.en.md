@@ -28,6 +28,10 @@ This repository is the public home and collaboration space of the *Surface Mesh 
 
 The report is a **technical survey and working record**, compiled from public literature, technical documentation, and project source code. It is not a peer-reviewed journal article, and this repository does not ship an executable mesh generator.
 
+> **AI involvement disclosure**: The report's title page states that AI was involved in data retrieval, issues discussion, and text proofreading and correction. The analysis, conclusions, and responsibility for the report remain with the author.
+
+**Current version:** v1.0.1 (2026-12-22).
+
 ## What's inside
 
 | Chapter | Topic | Highlights |
@@ -46,7 +50,7 @@ The report is written in Chinese, with an English abstract on the title page and
 |---|---|
 | Full report (PDF, 106 pages, ~4 MB) | [report/曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf) |
 | Editable source (DOCX, ~18 MB) | [report/source/曲面网格生成技术报告.docx](report/source/曲面网格生成技术报告.docx) |
-| Release v1.0.0 | [GitHub Releases](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.0) |
+| Release v1.0.1 | [GitHub Releases](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.1) |
 | Reading guide | [docs/reading-guide.md](docs/reading-guide.md) |
 | Detailed outline | [docs/outline.md](docs/outline.md) |
 | Report metadata and checksums | [docs/report-metadata.md](docs/report-metadata.md) |
@@ -81,6 +85,7 @@ The report is written in Chinese, with an English abstract on the title page and
 │   ├── errata.md
 │   ├── faq.md
 │   ├── releases/v1.0.0.md
+│   ├── releases/v1.0.1.md
 │   └── assets/cover.png
 ├── scripts/
 │   ├── verify_repo.py
@@ -110,7 +115,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_
   title        = {曲面网格生成技术报告},
   year         = {2026},
   month        = {12},
-  version      = {1.0.0},
+  version      = {1.0.1},
   howpublished = {GitHub},
   url          = {https://github.com/phan2012/surface-mesh-generation-report},
   note         = {106 pages, in Chinese}
