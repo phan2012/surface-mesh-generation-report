@@ -8,6 +8,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- 修正 Issue 模板配置中的 PDF 链接编码，确保联系链接可用。
+- 明确 Release 附件的 ASCII 文件名与校验和适用范围。
+- 将发布说明中的仓库链接改为绝对 URL，确保在 GitHub Releases 页面中可访问。
+
 ### 计划中
 
 - 持续收集并核实读者勘误（见 [docs/errata.md](docs/errata.md)）；
