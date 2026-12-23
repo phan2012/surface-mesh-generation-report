@@ -40,7 +40,7 @@
 | 英文标题 | Surface Mesh Generation — Technical Report |
 | 作者 | Wenshan（GitHub: [@phan2012](https://github.com/phan2012)） |
 | 版本 | v1.0.1 |
-| 发布日期 | 2026-12-22（报告封面日期 2026-12-20） |
+| 发布日期 | 2026-12-22 |
 | 语言 | 中文（含英文摘要） |
 | AI 参与 | 资料检索、问题讨论、文字勘误（见报告封面声明） |
 | 主文件 | [PDF](report/曲面网格生成技术报告.pdf) · [DOCX](report/source/曲面网格生成技术报告.docx) |
