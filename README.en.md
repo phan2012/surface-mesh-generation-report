@@ -5,7 +5,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
 </p>
 
-![Surface Mesh Generation — Technical Report cover](docs/assets/cover-home-v3.png)
+![Surface Mesh Generation — Technical Report cover](docs/assets/cover-home-v4.png)
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="Latest release"></a>
@@ -91,7 +91,7 @@ The report is written in Chinese, with an English abstract on the title page and
 │   ├── releases/v1.0.0.md
 │   ├── releases/v1.0.1.md
 │   ├── assets/cover.png
-│   └── assets/cover-home-v3.png
+│   └── assets/cover-home-v4.png
 ├── scripts/
 │   ├── verify_repo.py
 │   └── check_links.py
