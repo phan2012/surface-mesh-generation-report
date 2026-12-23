@@ -5,7 +5,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
 </p>
 
-![Surface Mesh Generation — Technical Report cover](docs/assets/cover-home-v5.png)
+![Surface Mesh Generation — Technical Report cover](https://raw.githubusercontent.com/phan2012/surface-mesh-generation-report/3fd8af044cf43f082647e8d0481bfd1039f6fd02/docs/assets/cover-home-v5.png?v=20261222-5)
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="Latest release"></a>
