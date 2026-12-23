@@ -1,5 +1,10 @@
 # Surface Mesh Generation — Technical Report
 
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/中文-README-0f766e?style=for-the-badge" alt="中文 README"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
+</p>
+
 ![Surface Mesh Generation — Technical Report cover](docs/assets/cover.png)
 
 <p align="center">
@@ -109,7 +114,7 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_
 
 ## Contact
 
-Technical exchange, collaboration, or licensing: `120690289@qq.com`
+Technical exchange: `120690289@qq.com`
 
 ## Citation
 

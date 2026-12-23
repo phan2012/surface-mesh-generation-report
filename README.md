@@ -1,5 +1,10 @@
 # 曲面网格生成技术报告
 
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/中文-README-0f766e?style=for-the-badge" alt="中文 README"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
+</p>
+
 ![《曲面网格生成技术报告》项目封面](docs/assets/cover.png)
 
 <p align="center">
@@ -141,7 +146,7 @@ flowchart LR
 
 ## 联系
 
-技术交流、合作或授权事宜：`120690289@qq.com`
+技术交流：`120690289@qq.com`
 
 ## 引用
 
