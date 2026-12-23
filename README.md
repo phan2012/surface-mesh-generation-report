@@ -5,7 +5,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
 </p>
 
-![《曲面网格生成技术报告》项目封面](docs/assets/cover.png)
+![《曲面网格生成技术报告》项目首页效果图](docs/assets/hero.png)
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="最新版本"></a>
@@ -97,7 +97,8 @@
 │   ├── faq.md                    # 常见问题
 │   ├── releases/v1.0.0.md        # v1.0.0 发布说明
 │   ├── releases/v1.0.1.md        # v1.0.1 发布说明（AI 参与声明）
-│   └── assets/cover.png          # 项目封面（原创）
+│   ├── assets/cover.png          # 项目封面（原创）
+│   └── assets/hero.png           # 项目首页效果图（原创）
 ├── scripts/
 │   ├── verify_repo.py            # 文件完整性、校验和、页数检查
 │   └── check_links.py            # Markdown 相对链接检查
@@ -143,7 +144,7 @@
 
 ## 许可与使用边界
 
-- **原创内容**：报告正文、导读、目录、项目封面及维护脚本，采用 [CC BY-NC-SA 4.0](LICENSE)（署名—非商业性使用—相同方式共享 4.0 国际）许可。
+- **原创内容**：报告正文、导读、目录、项目封面、首页效果图及维护脚本，采用 [CC BY-NC-SA 4.0](LICENSE)（署名—非商业性使用—相同方式共享 4.0 国际）许可。
 - **第三方内容**：报告中引用的第三方文字、图片、代码片段、商标、软件文档等，版权归原权利人所有，**不在本仓库许可范围内**。详见 [NOTICE.md](NOTICE.md)。
 - **免责声明**：报告按“现状”提供，不构成对任何技术方案、软件工具、产品性能或商业决策的承诺、保证或专业建议。完整声明见 [NOTICE.md](NOTICE.md) 与报告前言。
 - **无隶属关系**：本项目与 Gmsh、TetGen、Blender、OpenFOAM、ANSYS 等项目或公司无隶属、合作或背书关系；相关名称与商标归各自权利人所有。
