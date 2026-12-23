@@ -4,7 +4,7 @@ contact_links:
   - name: 阅读指南与章节导读
     url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/docs/reading-guide.md
     about: 先看这里，了解报告结构、前置知识与推荐阅读路径。
-  - name: 报告 PDF（106 页）
+  - name: 报告 PDF
     url: https://github.com/phan2012/surface-mesh-generation-report/blob/main/report/%E6%9B%B2%E9%9D%A2%E7%BD%91%E6%A0%BC%E7%94%9F%E6%88%90%E6%8A%80%E6%9C%AF%E6%8A%A5%E5%91%8A.pdf
     about: 下载或在线阅读完整报告。
   - name: 贡献指南

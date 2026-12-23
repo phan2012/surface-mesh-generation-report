@@ -9,14 +9,13 @@
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/PDF-106%20pages-0f766e" alt="106-page PDF">
   <img src="https://img.shields.io/badge/language-Chinese-1f6feb" alt="Language: Chinese">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-f59e0b" alt="License: CC BY-NC-SA 4.0"></a>
 </p>
 
 > **Metric-driven · anisotropic · Delaunay · foundational components · AI-for-mesh**
 >
-> A 106-page Chinese technical report surveying the theory, algorithms, engineering foundations, and AI-era paradigms of surface mesh generation.
+> A Chinese technical report surveying the theory, algorithms, engineering foundations, and AI-era paradigms of surface mesh generation.
 
 **中文版 / Chinese version:** [README.md](README.md)
 
@@ -24,7 +23,7 @@
 
 This repository is the public home and collaboration space of the *Surface Mesh Generation — Technical Report* (《曲面网格生成技术报告》). It provides:
 
-- **Full report PDF** (106 pages, in Chinese): [download](report/曲面网格生成技术报告.pdf)
+- **Full report PDF** (in Chinese): [download](report/曲面网格生成技术报告.pdf)
 - **Editable DOCX source**: [download](report/source/曲面网格生成技术报告.docx)
 - **Reading guide and detailed outline**: [reading guide](docs/reading-guide.md) · [outline](docs/outline.md)
 - **Version metadata, checksums, and citation**: [report metadata](docs/report-metadata.md) · [CITATION.cff](CITATION.cff)
@@ -53,7 +52,7 @@ The report is written in Chinese, with an English abstract on the title page and
 
 | Item | Link |
 |---|---|
-| Full report (PDF, 106 pages, ~4 MB) | [report/曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf) |
+| Full report (PDF, ~4 MB) | [report/曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf) |
 | Editable source (DOCX, ~18 MB) | [report/source/曲面网格生成技术报告.docx](report/source/曲面网格生成技术报告.docx) |
 | Release v1.0.1 | [GitHub Releases](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.1) |
 | Reading guide | [docs/reading-guide.md](docs/reading-guide.md) |
@@ -127,7 +126,7 @@ Technical exchange: `120690289@qq.com`
   version      = {1.0.1},
   howpublished = {GitHub},
   url          = {https://github.com/phan2012/surface-mesh-generation-report},
-  note         = {106 pages, in Chinese}
+  note         = {in Chinese}
 }
 ```
 

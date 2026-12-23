@@ -9,20 +9,19 @@
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="最新版本"></a>
-  <img src="https://img.shields.io/badge/PDF-106%20pages-0f766e" alt="PDF 共 106 页">
   <img src="https://img.shields.io/badge/language-Chinese-1f6feb" alt="语言：中文">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-f59e0b" alt="许可：CC BY-NC-SA 4.0"></a>
 </p>
 
 > **度量驱动 · 各向异性 · Delaunay 剖分 · 基础构件 · AI 范式**
 >
-> 一份 106 页的中文技术报告，系统梳理曲面网格生成的理论框架、经典算法、工程基础构件与 AI 时代的网格生成新范式。
+> 一份中文技术报告，系统梳理曲面网格生成的理论框架、经典算法、工程基础构件与 AI 时代的网格生成新范式。
 
 ## 这是什么
 
 本仓库是《曲面网格生成技术报告》的**公开主页与协作仓库**，提供：
 
-- **完整报告 PDF**（106 页）：[下载阅读](report/曲面网格生成技术报告.pdf)
+- **完整报告 PDF**：[下载阅读](report/曲面网格生成技术报告.pdf)
 - **可编辑 DOCX 源文件**：[下载源文件](report/source/曲面网格生成技术报告.docx)
 - **章节导读与详细目录**：[阅读指南](docs/reading-guide.md) · [详细目录](docs/outline.md)
 - **版本元数据、文件校验与引用信息**：[报告元数据](docs/report-metadata.md) · [CITATION.cff](CITATION.cff)
@@ -44,7 +43,6 @@
 | 发布日期 | 2026-12-22（报告封面日期 2026-12-20） |
 | 语言 | 中文（含英文摘要） |
 | AI 参与 | 资料检索、问题讨论、文字勘误（见报告封面声明） |
-| 篇幅 | 106 页 · 5 章 · 13 张表 |
 | 主文件 | [PDF](report/曲面网格生成技术报告.pdf) · [DOCX](report/source/曲面网格生成技术报告.docx) |
 | 许可 | [CC BY-NC-SA 4.0](LICENSE)（仅限原创内容；第三方素材除外，见 [NOTICE](NOTICE.md)） |
 | 正式发布 | [GitHub Releases](https://github.com/phan2012/surface-mesh-generation-report/releases) |
@@ -60,33 +58,9 @@
 | **第 5 章 AI 范式下的网格生成** | AI for Mesh | 生成式、判别式、编排式三类范式及代表工作；领域知识注入、统一接口；10 个开放问题与 6 个发展方向 |
 | **参考文献** | 延伸阅读 | 报告引用的 70 余项文献与技术资料 |
 
-报告第 2 章提出的度量驱动闭环可以概括为：
-
-```mermaid
-flowchart LR
-    A["物理场求解<br/>后验误差估计"] --> B["度量场构建与融合<br/>控制空间"]
-    B --> C["几何边界<br/>度量适配离散"]
-    C --> D["域内网格生成<br/>Delaunay / AFT / 八叉树"]
-    D --> E["质量优化<br/>边交换 · 节点重定位"]
-    E --> F{"收敛？"}
-    F -- "否：进入下一轮自适应" --> A
-    F -- "是" --> G["输出度量适配网格"]
-```
-
-## 四种读法
-
-| 目标 | 推荐路径 | 大致用时 |
-|---|---|---|
-| **先看全貌** | 第 1 章 → 第 2 章 → 第 5.2 节“开放问题与未来发展方向” | 1–2 小时 |
-| **理解算法与实现** | 第 2 章 → 第 3 章 → 第 4.2 节“几何谓词” | 4–6 小时 |
-| **做数据结构与工程** | 第 4 章 → 第 2 章（优化部分）→ 第 3.2 节“约束 Delaunay” | 3–5 小时 |
-| **AI4Mesh 研究** | 第 1 章 → 第 5 章 → 第 3.2 节“约束 Delaunay 剖分” | 2–3 小时 |
-
-更细的章节导读、前置知识与每章要点见 [阅读指南](docs/reading-guide.md)。
-
 ## 下载与阅读
 
-- **正式阅读版**：[曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf)（106 页，约 4 MB）
+- **正式阅读版**：[曲面网格生成技术报告.pdf](report/曲面网格生成技术报告.pdf)（约 4 MB）
 - **编辑源文件**：[曲面网格生成技术报告.docx](report/source/曲面网格生成技术报告.docx)（约 18 MB）
 - **推荐引用版本**：[GitHub Releases v1.0.1](https://github.com/phan2012/surface-mesh-generation-report/releases/tag/v1.0.1)
 - **报告目录与章节导读**：[详细目录](docs/outline.md) · [阅读指南](docs/reading-guide.md)
@@ -109,7 +83,7 @@ flowchart LR
 ├── CODE_OF_CONDUCT.md            # 行为准则
 ├── SECURITY.md                   # 安全问题报告
 ├── report/
-│   ├── 曲面网格生成技术报告.pdf      # 106 页发布版
+│   ├── 曲面网格生成技术报告.pdf      # 发布版
 │   ├── source/
 │   │   └── 曲面网格生成技术报告.docx  # 可编辑源文件
 │   ├── SHA256SUMS                # 发布文件校验和
@@ -161,7 +135,7 @@ flowchart LR
   version      = {1.0.1},
   howpublished = {GitHub},
   url          = {https://github.com/phan2012/surface-mesh-generation-report},
-  note         = {106 pages, in Chinese}
+  note         = {in Chinese}
 }
 ```
 
