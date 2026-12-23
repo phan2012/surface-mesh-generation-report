@@ -5,7 +5,7 @@
   <a href="README.en.md"><img src="https://img.shields.io/badge/English-README-1f6feb?style=for-the-badge" alt="English README"></a>
 </p>
 
-![《曲面网格生成技术报告》项目封面](docs/assets/cover-home.png)
+![《曲面网格生成技术报告》项目封面](docs/assets/cover-home-v2.png)
 
 <p align="center">
   <a href="https://github.com/phan2012/surface-mesh-generation-report/releases/latest"><img src="https://img.shields.io/github/v/release/phan2012/surface-mesh-generation-report?label=release" alt="最新版本"></a>
@@ -98,7 +98,7 @@
 │   ├── releases/v1.0.0.md        # v1.0.0 发布说明
 │   ├── releases/v1.0.1.md        # v1.0.1 发布说明（AI 参与声明）
 │   ├── assets/cover.png          # 项目封面（原创）
-│   └── assets/cover-home.png     # 项目首页封面（原创）
+│   └── assets/cover-home-v2.png  # 项目首页封面（原创）
 ├── scripts/
 │   ├── verify_repo.py            # 文件完整性、校验和、页数检查
 │   └── check_links.py            # Markdown 相对链接检查
