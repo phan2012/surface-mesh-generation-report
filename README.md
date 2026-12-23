@@ -139,6 +139,10 @@ flowchart LR
 
 提交前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)。请勿在公开 Issue 中粘贴未公开材料或未经授权的第三方素材。
 
+## 联系
+
+技术交流、合作或授权事宜：`120690289@qq.com`
+
 ## 引用
 
 如果这份报告对你的研究、教学或工程工作有帮助，请引用：

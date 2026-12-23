@@ -107,6 +107,10 @@ Contributions are welcome:
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) first. Do not post confidential material or unauthorized third-party content in public issues.
 
+## Contact
+
+Technical exchange, collaboration, or licensing: `120690289@qq.com`
+
 ## Citation
 
 ```bibtex
